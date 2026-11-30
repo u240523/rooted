@@ -36,4 +36,6 @@ yarn-error.log*
 /blob-report/
 /playwright/.cache/
 
+
+serviceAccountKey.json
 .env.local

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "carrots",
+    "name": "Carrots",
+    "category": "Vegetables",
+    "months": [7, 8, 9, 10, 11, 12],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "A versatile root vegetable suitable for soups, salads and roasting.",
+    "storageTips": "Store in the refrigerator.",
+    "imageUrl": "",
+    "source": "Demo data"
+  },
+  {
+    "id": "strawberries",
+    "name": "Strawberries",
+    "category": "Fruit",
+    "months": [6, 7, 8],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "A sweet summer fruit.",
+    "storageTips": "Refrigerate and wash shortly before eating.",
+    "imageUrl": "",
+    "source": "Demo data"
+  },
+  {
+    "id": "leeks",
+    "name": "Leeks",
+    "category": "Vegetables",
+    "months": [1, 2, 3, 10, 11, 12],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "A mild vegetable ideal for soups and stews.",
+    "storageTips": "Store in the refrigerator.",
+    "imageUrl": "",
+    "source": "Demo data"
+  },
+  {
+    "id": "apples",
+    "name": "Apples",
+    "category": "Fruit",
+    "months": [9, 10, 11],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "A crunchy fruit suitable for snacking and baking.",
+    "storageTips": "Store somewhere cool.",
+    "imageUrl": "",
+    "source": "Demo data"
+  },
+  {
+    "id": "asparagus",
+    "name": "Asparagus",
+    "category": "Vegetables",
+    "months": [5, 6],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "A tender spring vegetable suitable for grilling and roasting.",
+    "storageTips": "Refrigerate with the stems wrapped in a damp towel.",
+    "imageUrl": "",
+    "source": "Demo data"
+  }
+]
