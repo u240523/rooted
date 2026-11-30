@@ -12,12 +12,16 @@ import {
   IonText,
   IonSpinner,
   IonButtons,
-  IonBackButton
+  IonBackButton,
+  IonIcon
 } from '@ionic/react';
+
+import { logoGoogle } from 'ionicons/icons';
 
 import {
   loginUser,
-  resetPassword
+  resetPassword,
+  loginWithGoogle
 } from '../services/authServices';
 
 const Login: React.FC = () => {
@@ -29,6 +33,7 @@ const Login: React.FC = () => {
   const [message, setMessage] = useState('');
   const [loading, setLoading] = useState(false);
 
+  // Email and password login
   const handleLogin = async () => {
     setError('');
     setMessage('');
@@ -51,6 +56,24 @@ const Login: React.FC = () => {
     }
   };
 
+  // Google login
+  const handleGoogleLogin = async () => {
+    setError('');
+    setMessage('');
+    setLoading(true);
+
+    try {
+      await loginWithGoogle();
+      navigate('/profile', { replace: true });
+    } catch (err) {
+      console.error(err);
+      setError('Unable to sign in with Google.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  // Password reset
   const handlePasswordReset = async () => {
     setError('');
     setMessage('');
@@ -138,6 +161,21 @@ const Login: React.FC = () => {
           disabled={loading}
         >
           Forgot Password?
+        </IonButton>
+
+        <p className="ion-text-center">
+          or continue with
+        </p>
+
+        <IonButton
+          expand="block"
+          fill="outline"
+          color="medium"
+          onClick={handleGoogleLogin}
+          disabled={loading}
+        >
+          <IonIcon slot="start" icon={logoGoogle} />
+          Continue with Google
         </IonButton>
 
         <IonButton

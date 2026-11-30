@@ -3,12 +3,15 @@ import {
   signInWithEmailAndPassword,
   signOut,
   sendPasswordResetEmail,
-  updateProfile
+  updateProfile,
+  GoogleAuthProvider,
+  signInWithPopup
 } from 'firebase/auth';
 
 import {
   doc,
   setDoc,
+  getDoc,
   serverTimestamp
 } from 'firebase/firestore';
 
@@ -32,7 +35,6 @@ export const registerUser = async (
     displayName: name
   });
 
-  // Create the user's Firestore profile
   await setDoc(doc(db, 'users', user.uid), {
     uid: user.uid,
     name: name,
@@ -43,7 +45,7 @@ export const registerUser = async (
   return user;
 };
 
-// Log in an existing user
+// Log in with email and password
 export const loginUser = async (
   email: string,
   password: string
@@ -57,12 +59,40 @@ export const loginUser = async (
   return credential.user;
 };
 
-// Log out the current user
+// Log out
 export const logoutUser = async () => {
   await signOut(auth);
 };
 
-// Send a password reset email
+// Reset password
 export const resetPassword = async (email: string) => {
   await sendPasswordResetEmail(auth, email);
+};
+
+// Sign in or register with Google
+export const loginWithGoogle = async () => {
+  const provider = new GoogleAuthProvider();
+
+  provider.setCustomParameters({
+    prompt: 'select_account'
+  });
+
+  const credential = await signInWithPopup(auth, provider);
+
+  const user = credential.user;
+
+  const userRef = doc(db, 'users', user.uid);
+  const userSnapshot = await getDoc(userRef);
+
+  if (!userSnapshot.exists()) {
+    await setDoc(userRef, {
+      uid: user.uid,
+      name: user.displayName || 'User',
+      email: user.email,
+      createdAt: serverTimestamp(),
+      photoURL: user.photoURL
+    });
+  }
+
+  return user;
 };

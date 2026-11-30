@@ -12,10 +12,16 @@ import {
   IonText,
   IonSpinner,
   IonBackButton,
-  IonButtons
+  IonButtons,
+  IonIcon
 } from '@ionic/react';
 
-import { registerUser } from '../services/authServices';
+import { logoGoogle } from 'ionicons/icons';
+
+import {
+  registerUser,
+  loginWithGoogle
+} from '../services/authServices';
 
 const Register: React.FC = () => {
   const navigate = useNavigate();
@@ -59,6 +65,21 @@ const Register: React.FC = () => {
       setLoading(false);
     }
   };
+
+  const handleGoogleRegister = async () => {
+  setError('');
+  setLoading(true);
+
+  try {
+    await loginWithGoogle();
+    navigate('/profile', { replace: true });
+  } catch (err) {
+    console.error(err);
+    setError('Unable to continue with Google.');
+  } finally {
+    setLoading(false);
+  }
+};
 
   return (
     <IonPage>
@@ -130,7 +151,20 @@ const Register: React.FC = () => {
         >
           {loading ? <IonSpinner /> : 'Create Account'}
         </IonButton>
+        <p className="ion-text-center">
+  or continue with
+</p>
 
+<IonButton
+  expand="block"
+  fill="outline"
+  color="medium"
+  onClick={handleGoogleRegister}
+  disabled={loading}
+>
+  <IonIcon slot="start" icon={logoGoogle} />
+  Continue with Google
+</IonButton>
         <IonButton
           expand="block"
           fill="clear"
