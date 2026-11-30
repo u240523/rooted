@@ -1,12 +1,41 @@
+import { useState } from 'react';
+
 import {
-  IonContent,
-  IonHeader,
   IonPage,
+  IonHeader,
+  IonToolbar,
   IonTitle,
-  IonToolbar
+  IonContent,
+  IonButton,
+  IonIcon,
+  IonSpinner,
+  IonText
 } from '@ionic/react';
 
+import {
+  personCircleOutline,
+  heartOutline,
+  logOutOutline
+} from 'ionicons/icons';
+
+import { useAuth } from '../context/AuthContext';
+import { logoutUser } from '../services/authServices';
+
 const Profile: React.FC = () => {
+  const { user, loading } = useAuth();
+  const [error, setError] = useState('');
+
+  const handleLogout = async () => {
+    setError('');
+
+    try {
+      await logoutUser();
+    } catch (err) {
+      console.error(err);
+      setError('Unable to log out.');
+    }
+  };
+
   return (
     <IonPage>
       <IonHeader>
@@ -16,20 +45,85 @@ const Profile: React.FC = () => {
       </IonHeader>
 
       <IonContent className="ion-padding">
-        <h1>Your Profile</h1>
-        <p>Manage your Rooted account and preferences.</p>
 
-        {/* Profile picture */}
+        {loading ? (
+          <IonSpinner />
+        ) : user ? (
+          <>
 
-        {/* User information */}
+            <div className="ion-text-center">
 
-        {/* Location preferences */}
+              <IonIcon
+                icon={personCircleOutline}
+                style={{ fontSize: '100px' }}
+              />
 
-        {/* Notification settings */}
+              <h1>Welcome, {user.displayName || 'User'}</h1>
+              <p>{user.email}</p>
 
-        {/* Account settings */}
+            </div>
 
-        {/* Logout button */}
+            <IonButton
+              expand="block"
+              routerLink="/favourites"
+            >
+              <IonIcon slot="start" icon={heartOutline} />
+              My Favourites
+            </IonButton>
+
+            <IonButton
+              expand="block"
+              fill="outline"
+              color="danger"
+              onClick={handleLogout}
+            >
+              <IonIcon slot="start" icon={logOutOutline} />
+              Log Out
+            </IonButton>
+
+          </>
+        ) : (
+          <>
+
+            <div className="ion-text-center">
+
+              <IonIcon
+                icon={personCircleOutline}
+                style={{ fontSize: '100px' }}
+              />
+
+              <h1>Welcome to Rooted</h1>
+
+              <p>
+                Create an account to save your favourite
+                local producers.
+              </p>
+
+            </div>
+
+            <IonButton
+              expand="block"
+              routerLink="/login"
+            >
+              Log In
+            </IonButton>
+
+            <IonButton
+              expand="block"
+              fill="outline"
+              routerLink="/register"
+            >
+              Create Account
+            </IonButton>
+
+          </>
+        )}
+
+        {error && (
+          <IonText color="danger">
+            <p>{error}</p>
+          </IonText>
+        )}
 
       </IonContent>
     </IonPage>

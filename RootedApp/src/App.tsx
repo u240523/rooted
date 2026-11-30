@@ -12,6 +12,12 @@ import {
 import { IonReactRouter } from '@ionic/react-router';
 import { Navigate, Route } from 'react-router-dom';
 
+import { auth, db } from './services/firebase';
+
+console.log('Firebase Auth:', auth);
+console.log('Firebase Database:', db);
+import { AuthProvider } from './context/AuthContext';
+
 import {
   homeOutline,
   searchOutline,
@@ -21,6 +27,8 @@ import {
 } from 'ionicons/icons';
 
 // Rooted pages
+import Login from './pages/Login';
+import Register from './pages/Register';
 import Home from './pages/Home';
 import Explore from './pages/Explore';
 import Map from './pages/Map';
@@ -44,6 +52,7 @@ import './theme/variables.css';
 setupIonicReact();
 
 const App: React.FC = () => (
+  <AuthProvider>
   <IonApp>
     <IonReactRouter>
       <IonTabs>
@@ -74,6 +83,10 @@ const App: React.FC = () => (
             path="/"
             element={<Navigate to="/home" replace />}
           />
+
+          <Route path="/login" element={<Login />} />
+
+          <Route path="/register" element={<Register />} />
 
         </IonRouterOutlet>
 
@@ -108,7 +121,9 @@ const App: React.FC = () => (
 
       </IonTabs>
     </IonReactRouter>
+
   </IonApp>
+  </AuthProvider>
 );
 
 export default App;
