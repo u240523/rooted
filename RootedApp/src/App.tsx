@@ -11,6 +11,7 @@ import {
 
 import { IonReactRouter } from '@ionic/react-router';
 import { Redirect, Route } from 'react-router-dom';
+import { Navigate, Route } from 'react-router-dom';
 
 import {
   homeOutline,
@@ -30,6 +31,7 @@ import SeasonalGuide from './pages/SeasonalGuide';
 import ProducerDetails from './pages/ProducerDetails';
 
 // Ionic CSS
+
 import '@ionic/react/css/core.css';
 import '@ionic/react/css/normalize.css';
 import '@ionic/react/css/structure.css';
