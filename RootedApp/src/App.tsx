@@ -20,7 +20,7 @@ import {
   personOutline
 } from 'ionicons/icons';
 
-// Pages
+// Rooted pages
 import Home from './pages/Home';
 import Explore from './pages/Explore';
 import Map from './pages/Map';
@@ -43,77 +43,72 @@ import './theme/variables.css';
 
 setupIonicReact();
 
-const App: React.FC = () => {
-  return (
-    <IonApp>
-      <IonReactRouter>
-        <IonTabs>
+const App: React.FC = () => (
+  <IonApp>
+    <IonReactRouter>
+      <IonTabs>
 
-          <IonRouterOutlet>
+        <IonRouterOutlet>
 
-            <Route path="/home" element={<Home />} />
+          <Route path="/home" element={<Home />} />
 
-            <Route path="/explore" element={<Explore />} />
+          <Route path="/explore" element={<Explore />} />
 
-            <Route path="/map" element={<Map />} />
+          <Route path="/map" element={<Map />} />
 
-            <Route
-              path="/favourites"
-              element={<Favourites />}
-            />
+          <Route path="/favourites" element={<Favourites />} />
 
-            <Route path="/profile" element={<Profile />} />
+          <Route path="/profile" element={<Profile />} />
 
-            <Route
-              path="/home/seasonal"
-              element={<SeasonalGuide />}
-            />
+          <Route
+            path="/home/seasonal"
+            element={<SeasonalGuide />}
+          />
 
-            <Route
-              path="/explore/producer/:id"
-              element={<ProducerDetails />}
-            />
+          <Route
+            path="/explore/producer/:id"
+            element={<ProducerDetails />}
+          />
 
-            <Route
-              path="/"
-              element={<Navigate to="/home" replace />}
-            />
+          <Route
+            path="/"
+            element={<Navigate to="/home" replace />}
+          />
 
-          </IonRouterOutlet>
+        </IonRouterOutlet>
 
-          <IonTabBar slot="bottom">
+        <IonTabBar slot="bottom">
 
-            <IonTabButton tab="home" href="/home">
-              <IonIcon icon={homeOutline} />
-              <IonLabel>Home</IonLabel>
-            </IonTabButton>
+          <IonTabButton tab="home" href="/home">
+            <IonIcon icon={homeOutline} />
+            <IonLabel>Home</IonLabel>
+          </IonTabButton>
 
-            <IonTabButton tab="explore" href="/explore">
-              <IonIcon icon={searchOutline} />
-              <IonLabel>Explore</IonLabel>
-            </IonTabButton>
+          <IonTabButton tab="explore" href="/explore">
+            <IonIcon icon={searchOutline} />
+            <IonLabel>Explore</IonLabel>
+          </IonTabButton>
 
-            <IonTabButton tab="map" href="/map">
-              <IonIcon icon={mapOutline} />
-              <IonLabel>Map</IonLabel>
-            </IonTabButton>
+          <IonTabButton tab="map" href="/map">
+            <IonIcon icon={mapOutline} />
+            <IonLabel>Map</IonLabel>
+          </IonTabButton>
 
-            <IonTabButton tab="favourites" href="/favourites">
-              <IonIcon icon={heartOutline} />
-              <IonLabel>Saved</IonLabel>
-            </IonTabButton>
+          <IonTabButton tab="favourites" href="/favourites">
+            <IonIcon icon={heartOutline} />
+            <IonLabel>Saved</IonLabel>
+          </IonTabButton>
 
-            <IonTabButton tab="profile" href="/profile">
-              <IonIcon icon={personOutline} />
-              <IonLabel>Profile</IonLabel>
-            </IonTabButton>
+          <IonTabButton tab="profile" href="/profile">
+            <IonIcon icon={personOutline} />
+            <IonLabel>Profile</IonLabel>
+          </IonTabButton>
 
-          </IonTabBar>
+        </IonTabBar>
 
-        </IonTabs>
-      </IonReactRouter>
-    </IonApp>
-  );
-};
+      </IonTabs>
+    </IonReactRouter>
+  </IonApp>
+);
 
 export default App;

@@ -18,6 +18,13 @@ const Favourites: React.FC = () => {
       <IonContent className="ion-padding">
         <h1>Your Favourites</h1>
         <p>Keep all your favourite local producers in one place.</p>
+
+        {/* Saved producers */}
+
+        {/* Remove favourite functionality */}
+
+        {/* Empty favourites message */}
+
       </IonContent>
     </IonPage>
   );
