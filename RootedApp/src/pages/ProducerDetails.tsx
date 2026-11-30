@@ -17,7 +17,7 @@ import {
   IonSpinner,
   IonText
 } from '@ionic/react';
-
+import FavouriteButton from '../components/FavouriteButton';
 import {
   locationOutline,
   timeOutline,
@@ -147,6 +147,7 @@ const ProducerDetails: React.FC = () => {
             {/* General information */}
 
             <h1>{producer.name}</h1>
+            <FavouriteButton producerId={producer.id} />
 
             <IonChip color="success">
               {producer.type}

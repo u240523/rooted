@@ -75,9 +75,9 @@ const App: React.FC = () => (
           />
 
           <Route
-            path="/explore/producer/:id"
-            element={<ProducerDetails />}
-          />
+          path="/explore/producer/:id"
+          element={<ProducerDetails />}
+        />
 
           <Route
             path="/"
