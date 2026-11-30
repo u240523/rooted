@@ -1,2 +1,18 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+:root {
+  --ion-color-primary: #31543B;
+  --ion-color-primary-rgb: 49, 84, 59;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #2b4a34;
+  --ion-color-primary-tint: #46654f;
+
+  --ion-background-color: #F7F7EF;
+  --ion-text-color: #243229;
+
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-color: #78956B;
+  --ion-tab-bar-color-selected: #31543B;
+
+  --ion-toolbar-background: #F7F7EF;
+  --ion-toolbar-color: #31543B;
+}
