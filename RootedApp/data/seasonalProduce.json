@@ -1,62 +1,1171 @@
 [
   {
-    "id": "carrots",
-    "name": "Carrots",
-    "category": "Vegetables",
-    "months": [7, 8, 9, 10, 11, 12],
-    "transitionMonths": [],
-    "storageMonths": [],
-    "description": "A versatile root vegetable suitable for soups, salads and roasting.",
-    "storageTips": "Store in the refrigerator.",
-    "imageUrl": "",
-    "source": "Demo data"
-  },
-  {
-    "id": "strawberries",
-    "name": "Strawberries",
-    "category": "Fruit",
-    "months": [6, 7, 8],
-    "transitionMonths": [],
-    "storageMonths": [],
-    "description": "A sweet summer fruit.",
-    "storageTips": "Refrigerate and wash shortly before eating.",
-    "imageUrl": "",
-    "source": "Demo data"
-  },
-  {
-    "id": "leeks",
-    "name": "Leeks",
-    "category": "Vegetables",
-    "months": [1, 2, 3, 10, 11, 12],
-    "transitionMonths": [],
-    "storageMonths": [],
-    "description": "A mild vegetable ideal for soups and stews.",
-    "storageTips": "Store in the refrigerator.",
-    "imageUrl": "",
-    "source": "Demo data"
-  },
-  {
     "id": "apples",
     "name": "Apples",
     "category": "Fruit",
-    "months": [9, 10, 11],
-    "transitionMonths": [],
-    "storageMonths": [],
-    "description": "A crunchy fruit suitable for snacking and baking.",
-    "storageTips": "Store somewhere cool.",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "transitionMonths": [
+      8
+    ],
+    "storageMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      12
+    ],
+    "description": "Crisp orchard fruit for snacks and baking.",
+    "storageTips": "Refrigerate away from leafy greens.",
     "imageUrl": "",
-    "source": "Demo data"
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
   },
   {
     "id": "asparagus",
     "name": "Asparagus",
     "category": "Vegetables",
-    "months": [5, 6],
+    "months": [
+      5,
+      6
+    ],
+    "transitionMonths": [
+      4,
+      7
+    ],
+    "storageMonths": [],
+    "description": "Tender spring spears.",
+    "storageTips": "Refrigerate upright with stems in a little water.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "aubergine",
+    "name": "Aubergine",
+    "category": "Vegetables",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "transitionMonths": [
+      4,
+      9
+    ],
+    "storageMonths": [],
+    "description": "Mild purple vegetable with a soft cooked texture.",
+    "storageTips": "Keep cool and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "basil",
+    "name": "Basil",
+    "category": "Herbs",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      4,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Fragrant herb for salads and sauces.",
+    "storageTips": "Keep stems in water at room temperature.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "beetroot",
+    "name": "Beetroot",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      6
+    ],
+    "storageMonths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "description": "Earthy root vegetable.",
+    "storageTips": "Remove leaves and refrigerate.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "blackberry",
+    "name": "Blackberry",
+    "category": "Fruit",
+    "months": [
+      7,
+      8
+    ],
+    "transitionMonths": [
+      6,
+      9
+    ],
+    "storageMonths": [],
+    "description": "Dark summer berries.",
+    "storageTips": "Refrigerate unwashed and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "blackcurrants",
+    "name": "Blackcurrants",
+    "category": "Fruit",
+    "months": [
+      6
+    ],
     "transitionMonths": [],
     "storageMonths": [],
-    "description": "A tender spring vegetable suitable for grilling and roasting.",
-    "storageTips": "Refrigerate with the stems wrapped in a damp towel.",
+    "description": "Tart dark berries.",
+    "storageTips": "Refrigerate unwashed or freeze.",
     "imageUrl": "",
-    "source": "Demo data"
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "blueberry",
+    "name": "Blueberry",
+    "category": "Fruit",
+    "months": [
+      8
+    ],
+    "transitionMonths": [
+      7,
+      9
+    ],
+    "storageMonths": [],
+    "description": "Small sweet berries.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "bramley-apples",
+    "name": "Bramley Apples",
+    "category": "Fruit",
+    "months": [
+      10
+    ],
+    "transitionMonths": [
+      9,
+      11
+    ],
+    "storageMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12
+    ],
+    "description": "Tart cooking apples.",
+    "storageTips": "Keep refrigerated or in a cool ventilated place.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "broad-beans",
+    "name": "Broad Beans",
+    "category": "Vegetables",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "transitionMonths": [
+      5,
+      9
+    ],
+    "storageMonths": [],
+    "description": "Large beans with a creamy texture.",
+    "storageTips": "Refrigerate in their pods.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "transitionMonths": [
+      6
+    ],
+    "storageMonths": [],
+    "description": "Green flowering vegetable.",
+    "storageTips": "Refrigerate in a loosely closed bag.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "broccoli-purple-sprouting",
+    "name": "Broccoli (Purple Sprouting)",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      4,
+      10
+    ],
+    "storageMonths": [],
+    "description": "Purple flowering shoots.",
+    "storageTips": "Refrigerate and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "brussels-sprouts",
+    "name": "Brussels Sprouts",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      8
+    ],
+    "storageMonths": [],
+    "description": "Small leafy brassicas.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "Firm leafy vegetable.",
+    "storageTips": "Refrigerate whole or wrap cut portions.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "carrots",
+    "name": "Carrots",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [],
+    "storageMonths": [
+      6
+    ],
+    "description": "Crunchy sweet root vegetable.",
+    "storageTips": "Remove tops and refrigerate.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "Mild vegetable with compact florets.",
+    "storageTips": "Refrigerate in a loose bag.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "celeriac",
+    "name": "Celeriac",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      3,
+      9
+    ],
+    "storageMonths": [],
+    "description": "Knobbly root with celery flavour.",
+    "storageTips": "Refrigerate unpeeled.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "celery",
+    "name": "Celery",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "transitionMonths": [
+      6,
+      12
+    ],
+    "storageMonths": [],
+    "description": "Crisp aromatic stalks.",
+    "storageTips": "Refrigerate wrapped to retain moisture.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "chives",
+    "name": "Chives",
+    "category": "Herbs",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      5,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Delicate onion-flavoured herb.",
+    "storageTips": "Refrigerate wrapped in a damp towel.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "coriander",
+    "name": "Coriander",
+    "category": "Herbs",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "transitionMonths": [
+      5,
+      10
+    ],
+    "storageMonths": [],
+    "description": "Fresh aromatic leaves.",
+    "storageTips": "Refrigerate stems in water with a loose cover.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "courgette",
+    "name": "Courgette",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "transitionMonths": [
+      6,
+      10
+    ],
+    "storageMonths": [],
+    "description": "Tender summer squash.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "cucumbers",
+    "name": "Cucumbers",
+    "category": "Vegetables",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "transitionMonths": [
+      4,
+      10
+    ],
+    "storageMonths": [],
+    "description": "Cool crisp salad vegetable.",
+    "storageTips": "Refrigerate and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "dill",
+    "name": "Dill",
+    "category": "Herbs",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      5,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Feathery aromatic herb.",
+    "storageTips": "Refrigerate wrapped in a damp towel.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "fennel",
+    "name": "Fennel",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      6,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Crunchy bulb with an anise flavour.",
+    "storageTips": "Refrigerate with fronds removed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "french-beans",
+    "name": "French Beans",
+    "category": "Vegetables",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "transitionMonths": [
+      5,
+      10
+    ],
+    "storageMonths": [],
+    "description": "Tender green bean pods.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "gooseberries",
+    "name": "Gooseberries",
+    "category": "Fruit",
+    "months": [
+      7
+    ],
+    "transitionMonths": [
+      6,
+      8
+    ],
+    "storageMonths": [],
+    "description": "Tart green or red berries.",
+    "storageTips": "Refrigerate unwashed or freeze.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "kale",
+    "name": "Kale",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      4,
+      8
+    ],
+    "storageMonths": [],
+    "description": "Dark leafy brassica.",
+    "storageTips": "Refrigerate in a loose bag.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "leeks",
+    "name": "Leeks",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      4,
+      8
+    ],
+    "storageMonths": [],
+    "description": "Mild onion-family vegetable.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "lettuce",
+    "name": "Lettuce",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "Tender salad leaves.",
+    "storageTips": "Refrigerate dry in a container.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "mangetout",
+    "name": "Mangetout",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "transitionMonths": [
+      6,
+      10
+    ],
+    "storageMonths": [],
+    "description": "Flat edible pea pods.",
+    "storageTips": "Refrigerate and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "marrow",
+    "name": "Marrow",
+    "category": "Vegetables",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      7,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Large mild summer squash.",
+    "storageTips": "Keep cool; refrigerate cut portions.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "mint",
+    "name": "Mint",
+    "category": "Herbs",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "transitionMonths": [
+      3,
+      12
+    ],
+    "storageMonths": [],
+    "description": "Refreshing aromatic herb.",
+    "storageTips": "Refrigerate stems in water.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "mushrooms",
+    "name": "Mushrooms",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "Savoury edible fungi.",
+    "storageTips": "Refrigerate in a paper bag.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "new-season-potatoes",
+    "name": "New Season Potatoes",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "transitionMonths": [
+      5
+    ],
+    "storageMonths": [],
+    "description": "Tender early potatoes.",
+    "storageTips": "Keep in a cool dark place and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "category": "Vegetables",
+    "months": [
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      5,
+      7
+    ],
+    "storageMonths": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ],
+    "description": "Aromatic bulb vegetable.",
+    "storageTips": "Store in a cool dry ventilated place.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "pak-choi",
+    "name": "Pak Choi",
+    "category": "Vegetables",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      1,
+      4
+    ],
+    "storageMonths": [],
+    "description": "Tender leafy Asian brassica.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "parsley",
+    "name": "Parsley",
+    "category": "Herbs",
+    "months": [
+      1,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      5
+    ],
+    "storageMonths": [],
+    "description": "Fresh leafy herb.",
+    "storageTips": "Refrigerate stems in water.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "parsnip",
+    "name": "Parsnip",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      7
+    ],
+    "storageMonths": [],
+    "description": "Sweet pale root vegetable.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "peas",
+    "name": "Peas",
+    "category": "Vegetables",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "transitionMonths": [
+      6,
+      10
+    ],
+    "storageMonths": [],
+    "description": "Sweet green peas.",
+    "storageTips": "Refrigerate in pods or freeze.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "peppers",
+    "name": "Peppers",
+    "category": "Vegetables",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      4,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Sweet colourful vegetables.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "pumpkins",
+    "name": "Pumpkins",
+    "category": "Vegetables",
+    "months": [
+      10,
+      11
+    ],
+    "transitionMonths": [
+      9,
+      12
+    ],
+    "storageMonths": [],
+    "description": "Firm winter squash.",
+    "storageTips": "Store whole in a cool dry place.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "radish",
+    "name": "Radish",
+    "category": "Vegetables",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      4,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Peppery crunchy roots.",
+    "storageTips": "Remove tops and refrigerate.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "raspberry",
+    "name": "Raspberry",
+    "category": "Fruit",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      11
+    ],
+    "storageMonths": [],
+    "description": "Soft fragrant berries.",
+    "storageTips": "Refrigerate unwashed and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "rhubarb",
+    "name": "Rhubarb",
+    "category": "Fruit",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "transitionMonths": [
+      4,
+      9
+    ],
+    "storageMonths": [],
+    "description": "Tart stalks used in desserts.",
+    "storageTips": "Refrigerate stalks; discard leaves.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "rooster-potatoes",
+    "name": "Rooster Potatoes",
+    "category": "Vegetables",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "transitionMonths": [
+      8
+    ],
+    "storageMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      12
+    ],
+    "description": "Red-skinned floury potatoes.",
+    "storageTips": "Keep in a cool dark ventilated place.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "runner-beans",
+    "name": "Runner Beans",
+    "category": "Vegetables",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "transitionMonths": [],
+    "storageMonths": [],
+    "description": "Long edible bean pods.",
+    "storageTips": "Refrigerate unwashed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "sage",
+    "name": "Sage",
+    "category": "Herbs",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      1,
+      4
+    ],
+    "storageMonths": [],
+    "description": "Earthy aromatic herb.",
+    "storageTips": "Refrigerate wrapped or dry for later use.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "scallions",
+    "name": "Scallions",
+    "category": "Vegetables",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      4,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Mild young onions.",
+    "storageTips": "Refrigerate in a loose bag.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "shallots",
+    "name": "Shallots",
+    "category": "Vegetables",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      5
+    ],
+    "storageMonths": [
+      1,
+      2,
+      11,
+      12
+    ],
+    "description": "Small mild onion bulbs.",
+    "storageTips": "Keep cool, dry and ventilated.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "category": "Vegetables",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      5
+    ],
+    "storageMonths": [],
+    "description": "Tender green leaves.",
+    "storageTips": "Refrigerate dry and use promptly.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "strawberries",
+    "name": "Strawberries",
+    "category": "Fruit",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      4
+    ],
+    "storageMonths": [],
+    "description": "Sweet red berries.",
+    "storageTips": "Refrigerate unwashed and remove spoiled berries.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "swede",
+    "name": "Swede",
+    "category": "Vegetables",
+    "months": [
+      1,
+      2,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      4,
+      6
+    ],
+    "storageMonths": [
+      5
+    ],
+    "description": "Firm sweet root vegetable.",
+    "storageTips": "Refrigerate or keep in a cool place.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "thyme",
+    "name": "Thyme",
+    "category": "Herbs",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "transitionMonths": [
+      1,
+      4
+    ],
+    "storageMonths": [],
+    "description": "Small aromatic herb leaves.",
+    "storageTips": "Refrigerate wrapped or dry for later use.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "category": "Vegetables",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "transitionMonths": [
+      4,
+      11
+    ],
+    "storageMonths": [],
+    "description": "Juicy fruit used as a vegetable.",
+    "storageTips": "Ripen at room temperature and refrigerate ripe fruit if needed.",
+    "imageUrl": "",
+    "source": "https://www.bordbia.ie/whats-in-season/best-in-season"
   }
 ]
