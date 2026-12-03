@@ -1,0 +1,185 @@
+[
+  {
+    "id": "gorse-farm",
+    "name": "Gorse Farm",
+    "county": "Wexford",
+    "address": "New Deerpark, Bunclody, Y21 R836",
+    "latitude": 52.50176,
+    "longitude": -6.5684,
+    "type": "Farm",
+    "categories": [
+      "Vegetables",
+      "Herbs"
+    ],
+    "description": "Salad crops and seasonal vegetable boxes; arrange collection in advance.",
+    "website": "https://www.gorsefarm.ie",
+    "phone": "+353 86 304 9447",
+    "openingHours": "By arrangement",
+    "sustainabilityTags": [
+      "Farm Gate Sales"
+    ],
+    "source": "https://farmatlas.eu/en/farm/gorse-farm/",
+    "imageUrl": ""
+  },
+  {
+    "id": "newbarn-farm",
+    "name": "Newbarn Farm Shop",
+    "county": "Meath",
+    "address": "Donaghmore, Ashbourne",
+    "latitude": 53.489836,
+    "longitude": -6.380133,
+    "type": "Farm Shop",
+    "categories": [
+      "Vegetables",
+      "Fruit",
+      "Eggs",
+      "Meat",
+      "Bread"
+    ],
+    "description": "Farm shop offering homegrown vegetables and goods from other suppliers.",
+    "website": "https://newbarnfarm.ie/",
+    "phone": "+353 1 849 9337",
+    "openingHours": "Check website",
+    "sustainabilityTags": [
+      "Locally Grown",
+      "Free Range Eggs"
+    ],
+    "source": "https://www.discoverboynevalley.ie/plan-your-visit/things-to-do/newbarn-farm-shop-and-open-farm",
+    "imageUrl": ""
+  },
+  {
+    "id": "rock-farm-slane",
+    "name": "Rock Farm Slane",
+    "county": "Meath",
+    "address": "Slane, C15 FNP4",
+    "latitude": 53.7057,
+    "longitude": -6.55929,
+    "type": "Farm",
+    "categories": [
+      "Vegetables",
+      "Eggs",
+      "Meat"
+    ],
+    "description": "Farm offering vegetables, eggs and meat through direct sales.",
+    "website": "https://rockfarmslane.ie",
+    "phone": "+353 41 988 4861",
+    "openingHours": "By appointment",
+    "sustainabilityTags": [
+      "Farm Gate Sales"
+    ],
+    "source": "https://farmatlas.eu/en/farm/rock-farm/",
+    "imageUrl": ""
+  },
+  {
+    "id": "knockdrinna",
+    "name": "Knockdrinna",
+    "county": "Kilkenny",
+    "address": "Main Street, Stoneyford",
+    "latitude": 52.53639,
+    "longitude": -7.22812,
+    "type": "Farm",
+    "categories": [
+      "Vegetables"
+    ],
+    "description": "Seasonal garden produce; confirm collection arrangements before visiting.",
+    "website": "https://www.knockdrinna.com",
+    "phone": "+353 83 067 4808",
+    "openingHours": "Friday and Saturday; confirm ahead",
+    "sustainabilityTags": [
+      "Farm Gate Sales"
+    ],
+    "source": "https://farmatlas.eu/en/farm/knockdrinna-farmhouse-cheese/",
+    "imageUrl": ""
+  },
+  {
+    "id": "yellow-belly-farm",
+    "name": "Yellow Belly Farm",
+    "county": "Wexford",
+    "address": "Ballyedmond, P25 KD58",
+    "latitude": 52.53196,
+    "longitude": -6.43138,
+    "type": "Farm",
+    "categories": [
+      "Vegetables",
+      "Fruit",
+      "Herbs"
+    ],
+    "description": "Market garden offering produce through direct sales and a box scheme.",
+    "website": "https://www.yellowbellyfarm.com",
+    "phone": "",
+    "openingHours": "Friday 17:00–19:00; confirm ahead",
+    "sustainabilityTags": [
+      "Farm Gate Sales"
+    ],
+    "source": "https://farmatlas.eu/en/farm/yellow-belly-farm/",
+    "imageUrl": ""
+  },
+  {
+    "id": "lunasa-farm",
+    "name": "Lúnasa Farm",
+    "county": "Clare",
+    "address": "1 Main Street, Clarecastle, V95 F961",
+    "latitude": 52.81031,
+    "longitude": -8.84844,
+    "type": "Farm Shop",
+    "categories": [
+      "Meat"
+    ],
+    "description": "Direct-sale beef and pork producer.",
+    "website": "https://lunasafarm.ie",
+    "phone": "+353 87 352 6663",
+    "openingHours": "Friday and Saturday 09:00–13:00; confirm ahead",
+    "sustainabilityTags": [
+      "Farm Gate Sales"
+    ],
+    "source": "https://farmatlas.eu/en/farm/lunasa-farm/",
+    "imageUrl": ""
+  },
+  {
+    "id": "fat-tomato",
+    "name": "Fat Tomato",
+    "county": "Wexford",
+    "address": "Ballymore, Camolin, Y21 RD60",
+    "latitude": 52.59143,
+    "longitude": -6.39853,
+    "type": "Farm",
+    "categories": [
+      "Vegetables",
+      "Eggs",
+      "Preserves",
+      "Herbs"
+    ],
+    "description": "Small producer selling garden crops, eggs and preserves.",
+    "website": "https://www.fattomato.ie",
+    "phone": "+353 86 221 2217",
+    "openingHours": "Check website",
+    "sustainabilityTags": [
+      "Farm Gate Sales"
+    ],
+    "source": "https://farmatlas.eu/en/farm/fat-tomato/",
+    "imageUrl": ""
+  },
+  {
+    "id": "malone-fruit-farm",
+    "name": "Malone’s Fruit Farm and Farm Shop",
+    "county": "Carlow",
+    "address": "Closh, Ballon, R93 KX30",
+    "latitude": 52.733183,
+    "longitude": -6.744693,
+    "type": "Farm Shop",
+    "categories": [
+      "Fruit",
+      "Preserves"
+    ],
+    "description": "Berry grower with a shop selling seasonal fruit and preserves.",
+    "website": "https://www.malonefruitfarm.com",
+    "phone": "+353 59 915 9477",
+    "openingHours": "Check website",
+    "sustainabilityTags": [
+      "Locally Grown",
+      "Seasonal Produce"
+    ],
+    "source": "https://carlowtourism.com/wp-content/uploads/2021/08/Carlow-Food-Trail-April-2017.pdf#page=10",
+    "imageUrl": ""
+  }
+]
