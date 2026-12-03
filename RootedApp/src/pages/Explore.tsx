@@ -15,7 +15,9 @@ import {
   IonSpinner,
   IonText,
   IonChip,
-  IonIcon
+  IonIcon,
+  IonButtons,
+  IonBackButton
 } from '@ionic/react';
 
 import {
@@ -53,7 +55,12 @@ const Explore: React.FC = () => {
   return (
     <IonPage>
       <IonHeader>
+
+        
         <IonToolbar>
+          <IonButtons slot="start">
+                    <IonBackButton defaultHref="/home" />
+                  </IonButtons>
           <IonTitle>Explore</IonTitle>
         </IonToolbar>
       </IonHeader>

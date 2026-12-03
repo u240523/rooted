@@ -87,7 +87,7 @@ const MapPage: React.FC = () => {
             <IonBackButton defaultHref="/home" />
           </IonButtons>
 
-          <IonTitle>Explore Map</IonTitle>
+          <IonTitle>Map</IonTitle>
 
         </IonToolbar>
       </IonHeader>

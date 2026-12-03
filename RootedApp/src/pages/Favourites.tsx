@@ -14,7 +14,9 @@ import {
   IonButton,
   IonIcon,
   IonSpinner,
-  IonText
+  IonText,
+  IonButtons,
+  IonBackButton
 } from '@ionic/react';
 
 import { useIonViewWillEnter } from '@ionic/react';
@@ -132,6 +134,9 @@ const Favourites: React.FC = () => {
 
       <IonHeader>
         <IonToolbar>
+          <IonButtons slot="start">
+                    <IonBackButton defaultHref="/home" />
+                  </IonButtons>
           <IonTitle>Saved Producers</IonTitle>
         </IonToolbar>
       </IonHeader>

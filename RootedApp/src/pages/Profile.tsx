@@ -9,7 +9,9 @@ import {
   IonButton,
   IonIcon,
   IonSpinner,
-  IonText
+  IonText,
+  IonButtons,
+  IonBackButton
 } from '@ionic/react';
 
 import {
@@ -40,6 +42,9 @@ const Profile: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
+          <IonButtons slot="start">
+                    <IonBackButton defaultHref="/home" />
+                  </IonButtons>
           <IonTitle>Profile</IonTitle>
         </IonToolbar>
       </IonHeader>
