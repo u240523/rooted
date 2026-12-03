@@ -1,4 +1,5 @@
 import {
+  IonButton,
   IonContent,
   IonHeader,
   IonPage,
@@ -15,10 +16,22 @@ const Home: React.FC = () => {
         </IonToolbar>
       </IonHeader>
 
-      <IonContent className="ion-padding">
-        <h1>Welcome to Rooted</h1>
-        <p>Discover fresh, local and seasonal produce.</p>
-      </IonContent>
+     <IonContent fullscreen>
+
+  <h1>Welcome to Rooted</h1>
+
+  <p>Discover local and sustainable produce.</p>
+
+  <IonButton routerLink="/explore">
+    Explore Producers
+  </IonButton>
+
+  <IonButton routerLink="/home/seasonal">
+    Seasonal Guide
+  </IonButton>
+
+</IonContent>
+      
     </IonPage>
   );
 };

@@ -37,6 +37,7 @@ import Profile from './pages/Profile';
 import SeasonalGuide from './pages/SeasonalGuide';
 import ProducerDetails from './pages/ProducerDetails';
 
+
 // Ionic CSS
 import '@ionic/react/css/core.css';
 import '@ionic/react/css/normalize.css';
@@ -69,20 +70,13 @@ const App: React.FC = () => (
 
           <Route path="/profile" element={<Profile />} />
 
-          <Route
-            path="/home/seasonal"
-            element={<SeasonalGuide />}
-          />
+          <Route path="/home/seasonal" element={<SeasonalGuide />}/>
 
-          <Route
-          path="/explore/producer/:id"
-          element={<ProducerDetails />}
-        />
+          <Route path="/explore/producer/:id" element={<ProducerDetails />} />
 
-          <Route
-            path="/"
-            element={<Navigate to="/home" replace />}
-          />
+           <Route path="/home/seasonal" element={<SeasonalGuide />}/>
+
+          <Route path="/" element={<Navigate to="/home" replace />} />
 
           <Route path="/login" element={<Login />} />
 
@@ -116,6 +110,8 @@ const App: React.FC = () => (
             <IonIcon icon={personOutline} />
             <IonLabel>Profile</IonLabel>
           </IonTabButton>
+
+          
 
         </IonTabBar>
 

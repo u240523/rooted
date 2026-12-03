@@ -1,15 +1,8 @@
-import {
-  collection,
-  getDocs
-} from 'firebase/firestore';
-
+import { collection, getDocs } from 'firebase/firestore';
 import { db } from './firebase';
+import type { SeasonalProduce } from '../types/SeasonalProduce';
 
-import type { SeasonalProduce } from
-  '../types/SeasonalProduce';
-
-export const getSeasonalProduce = async ():
-  Promise<SeasonalProduce[]> => {
+export const getSeasonalProduce = async (): Promise<SeasonalProduce[]> => {
 
   const snapshot = await getDocs(
     collection(db, 'seasonalProduce')
@@ -19,4 +12,5 @@ export const getSeasonalProduce = async ():
     ...document.data(),
     id: document.id
   } as SeasonalProduce));
+
 };
