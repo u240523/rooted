@@ -8,7 +8,8 @@ import {
   IonToolbar,
   IonSpinner,
   IonButton,
-  IonIcon
+  IonIcon,
+  IonText
 } from '@ionic/react';
 //
 import {
@@ -19,16 +20,10 @@ import {
 } from '@react-google-maps/api';
 import { navigateOutline } from 'ionicons/icons';
 //
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
-interface MapLocation {
-  id: number;
-  name: string;
-  position: {
-    lat: number;
-    lng: number;
-  };
-}
+import { getProducers } from '../services/producerService';
+import type { Producer } from '../types/Producer';
 
 const containerStyle = {
   width: '100%',
@@ -39,43 +34,39 @@ const position = await new Promise<GeolocationPosition>((resolve, reject) => {
   navigator.geolocation.getCurrentPosition(resolve, reject);
 });
 
+interface ProducerLocation {
+  id: Producer['id'];
+  name: Producer['name'];
+  position: {
+    lat: Producer['latitude'];
+    lng: Producer['longitude'];
+  };
+}
+
 const center = {
   lat: position.coords.latitude,
   lng: position.coords.longitude
 };
 
-
-const locations: MapLocation[] = [
-  {
-    id: 1,
-    name: 'Dublin',
-    position: {
-      lat: 53.3498,
-      lng: -6.2603
-    }
-  },
-  {
-    id: 2,
-    name: 'Cork',
-    position: {
-      lat: 51.8985,
-      lng: -8.4756
-    }
-  },
-  {
-    id: 3,
-    name: 'Galway',
-    position: {
-      lat: 53.2707,
-      lng: -9.0568
-    }
-  }
-];
-
 const MapPage: React.FC = () => {
+  const [producers, setProducers] = useState<Producer[]>([]);
+
+   useEffect(() => {
+      const loadProducers = async () => {
+        try {
+          const producers = await getProducers();
+          setProducers(producers);
+        } catch (err) {
+          console.error(err);
+          <IonText> 'Cannot load producers. Please try again later.' </IonText>
+        }
+      };
+  
+      loadProducers();
+    }, []);
 
   const [selected, setSelected] =
-    useState<MapLocation | null>(null);
+    useState<ProducerLocation | null>(null);
 
   const apiKey =
     import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
@@ -142,11 +133,20 @@ const MapPage: React.FC = () => {
             onClick={() => setSelected(null)}
           >
 
-            {locations.map((location) => (
+            {producers.map((producer) => (
               <Marker
-                key={location.id}
-                position={location.position}
-                onClick={() => setSelected(location)}
+                key={producer.id}
+                position={{ lat: producer.latitude, lng: producer.longitude }}
+                onClick={() =>
+                  setSelected({
+                    id: producer.id,
+                    name: producer.name,
+                    position: {
+                      lat: producer.latitude,
+                      lng: producer.longitude
+                    }
+                  })
+                }
               />
             ))}
 
