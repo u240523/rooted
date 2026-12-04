@@ -6,7 +6,9 @@ import {
   IonPage,
   IonTitle,
   IonToolbar,
-  IonSpinner
+  IonSpinner,
+  IonButton,
+  IonIcon
 } from '@ionic/react';
 //
 import {
@@ -15,6 +17,7 @@ import {
   Marker,
   useJsApiLoader
 } from '@react-google-maps/api';
+import { navigateOutline } from 'ionicons/icons';
 //
 import { useState } from 'react';
 
@@ -82,6 +85,15 @@ const MapPage: React.FC = () => {
     googleMapsApiKey: apiKey || ''
   });
 
+  const openDirections = () => {
+    if (!selected) return;
+
+    const url =
+      `https://www.google.com/maps/dir/?api=1&destination=${selected.position.lat},${selected.position.lng}`;
+
+    window.open(url, '_blank', 'noopener,noreferrer');
+  };
+
   return (
     <IonPage>
 
@@ -146,13 +158,16 @@ const MapPage: React.FC = () => {
                 <div>
                   <h3>{selected.name}</h3>
 
-                  <p>
-                    Latitude: {selected.position.lat}
-                  </p>
-
-                  <p>
-                    Longitude: {selected.position.lng}
-                  </p>
+                  <IonButton
+                      expand="block"
+                        onClick={openDirections}
+                  >
+                  <IonIcon
+                    slot="start"
+                    icon={navigateOutline}
+                  />
+                     Get Directions
+                  </IonButton>
                 </div>
               </InfoWindow>
             )}
