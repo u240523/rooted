@@ -1,0 +1,45 @@
+/* Homepage cards */
+
+.rooted-home ion-card {
+  --background: #33491D;
+  --color: #FFFFFF;
+
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(134, 255, 34, 0.);
+}
+
+/* Card titles and text */
+
+.rooted-home ion-card-title,
+.rooted-home ion-card-subtitle,
+.rooted-home ion-card-content,
+.rooted-home ion-card p,
+.rooted-home ion-card ion-icon {
+  color: #FFFFFF;
+}
+
+/* Buttons inside cards */
+
+.rooted-home ion-card ion-button {
+  --color: #FFFFFF;
+  --border-color: #FFFFFF;
+  --border-radius: 8px;
+
+}
+
+/* Chips inside cards */
+
+.rooted-home ion-card ion-chip {
+  --background: #d4ffeb;
+  --color: #FFFFFF;
+
+  color: #FFFFFF;
+}
+
+/* Card images */
+
+.rooted-home ion-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
