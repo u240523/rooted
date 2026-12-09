@@ -6,16 +6,19 @@ import {
   IonPage,
   IonTitle,
   IonToolbar,
-  IonSpinner
+  IonSpinner,
+  IonButton,
+  IonIcon
 } from '@ionic/react';
-
+//
 import {
   GoogleMap,
   InfoWindow,
   Marker,
   useJsApiLoader
 } from '@react-google-maps/api';
-
+import { navigateOutline } from 'ionicons/icons';
+//
 import { useState } from 'react';
 
 interface MapLocation {
@@ -32,10 +35,15 @@ const containerStyle = {
   height: '100%'
 };
 
+const position = await new Promise<GeolocationPosition>((resolve, reject) => {
+  navigator.geolocation.getCurrentPosition(resolve, reject);
+});
+
 const center = {
-  lat: 53.4129,
-  lng: -8.2439
+  lat: position.coords.latitude,
+  lng: position.coords.longitude
 };
+
 
 const locations: MapLocation[] = [
   {
@@ -77,6 +85,15 @@ const MapPage: React.FC = () => {
     googleMapsApiKey: apiKey || ''
   });
 
+  const openDirections = () => {
+    if (!selected) return;
+
+    const url =
+      `https://www.google.com/maps/dir/?api=1&destination=${selected.position.lat},${selected.position.lng}`;
+
+    window.open(url, '_blank', 'noopener,noreferrer');
+  };
+
   return (
     <IonPage>
 
@@ -116,7 +133,7 @@ const MapPage: React.FC = () => {
           <GoogleMap
             mapContainerStyle={containerStyle}
             center={center}
-            zoom={7}
+            zoom={14}
             options={{
               streetViewControl: false,
               mapTypeControl: false,
@@ -141,13 +158,16 @@ const MapPage: React.FC = () => {
                 <div>
                   <h3>{selected.name}</h3>
 
-                  <p>
-                    Latitude: {selected.position.lat}
-                  </p>
-
-                  <p>
-                    Longitude: {selected.position.lng}
-                  </p>
+                  <IonButton
+                      expand="block"
+                        onClick={openDirections}
+                  >
+                  <IonIcon
+                    slot="start"
+                    icon={navigateOutline}
+                  />
+                     Get Directions
+                  </IonButton>
                 </div>
               </InfoWindow>
             )}
