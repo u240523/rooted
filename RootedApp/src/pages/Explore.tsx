@@ -171,7 +171,7 @@ const Explore: React.FC = () => {
             </IonCardContent>
           </IonCard>
         ))}
-      </IonContent>gi
+      </IonContent>
     </IonPage>
   );
 };
